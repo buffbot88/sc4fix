@@ -41,6 +41,7 @@ uint64_t GetAssemblyVersion(HMODULE hModule) {
 				uint64_t qwValue = (uint64_t)verInfo->dwFileVersionMS << 32;
 				qwValue |= verInfo->dwFileVersionLS;
 
+				delete[] verData;
 				return qwValue;
 			}
 		}
